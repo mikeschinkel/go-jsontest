@@ -1,0 +1,12 @@
+{
+  "name": "go-jsontest",
+  "label": "",
+  "description": "",
+  "language": "go",
+  "status": "active",
+  "dependencies": [],
+  "documents": {
+    "rules": []
+  },
+  "identity": "73e5a890be1961476d2c129bff9e6558e670c567"
+}

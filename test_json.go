@@ -15,7 +15,7 @@ type pathKind int
 // pathKind constants define different types of JSON path expressions for classification and handling.
 const (
 	plainPath pathKind = iota // Plain GJSON path without special syntax
-	pipedPath                 // Path with pipe functions (e.g., "path|func()")
+	pipedPath                 // RelPath with pipe functions (e.g., "path|func()")
 	arrayPath                 // Array iteration path (e.g., "arr.[].subpath")
 )
 
